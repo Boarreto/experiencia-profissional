@@ -56,7 +56,7 @@ automatizadas, de ponta a ponta: banco de dados, API e interface.
 
 ## 🚀 Projetos
 
-- **ReproMend** *(em breve open source)*: agentes de debug por módulo que
+- **[ReproMend](https://github.com/Boarreto/repromend-case)** *(em breve open source)*: agentes de debug por módulo que
   reproduzem o bug num teste, corrigem dentro do escopo e entregam um Pull
   Request comprovado.
 - **[Meada · Gestão da produção](https://github.com/Boarreto/meada-sys-case)** 🚧:
